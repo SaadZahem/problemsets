@@ -31,6 +31,9 @@ Documentation = "https://github.com/U.N. Owen/cses#readme"
 Issues = "https://github.com/U.N. Owen/cses/issues"
 Source = "https://github.com/U.N. Owen/cses"
 
+[project.scripts]
+next = "scripts.next_problem:main"
+
 [tool.hatch.version]
 path = "src/cses/__about__.py"
 

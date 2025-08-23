@@ -1,0 +1,11 @@
+r"""
+{{ docs }}
+"""
+
+
+def main({% for param in parameters %}{{ param.name }}: {{ param.type }}, {% endfor %}) -> {{ returnType }}:
+    return NotImplemented
+
+
+if __name__ == "__main__":
+    print(main(input()))
